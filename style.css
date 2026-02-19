@@ -1,0 +1,52 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+/* Header */
+header {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 40px 0;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+/* Section Container */
+.container {
+    background-color: #e6e6e6;
+    margin: 20px auto;
+    padding: 20px;
+    width: 90%;
+    border-radius: 5px;
+}
+
+/* Section Headings */
+.container h2 {
+    margin-bottom: 15px;
+}
+
+/* Skills List */
+ul {
+    margin-left: 20px;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
